@@ -18,10 +18,7 @@ While application is in background and suspended (e.g. press the home button and
 2015-11-05 12:13:27.282 LongRunningTaskLocationExample[1788:397433] <+42.34144212,-71.36094516> +/- 10.00m (speed 0.43 mps / course 58.01) @ 11/5/15, 12:12:07 PM Eastern Standard Time
 2015-11-05 12:13:27.412 LongRunningTaskLocationExample[1788:397433] <+42.34144239,-71.36094487> +/- 65.00m (speed -1.00 mps / course -1.00) @ 11/5/15, 12:13:27 PM Eastern Standard Time
 2015-11-05 12:13:27.439 LongRunningTaskLocationExample[1788:397433] <+42.34144281,-71.36094747> +/- 65.00m (speed -1.00 mps / course -1.00) @ 11/5/15, 12:13:27 PM Eastern Standard Time
-2015-11-05 12:13:27.673 LongRunningTaskLocationExample[1788:397433] <+42.34143659,-71.36095707> +/- 65.00m (speed -1.00 mps / course -1.00) @ 11/5/15, 12:13:27 PM Eastern Standard Time
-2015-11-05 12:13:29.416 LongRunningTaskLocationExample[1788:397433] <+42.34142014,-71.36113749> +/- 65.00m (speed -1.00 mps / course -1.00) @ 11/5/15, 12:13:29 PM Eastern Standard Time
-2015-11-05 12:13:33.215 LongRunningTaskLocationExample[1788:397433] <+42.34136236,-71.36114616> +/- 50.00m (speed 0.00 mps / course -1.00) @ 11/5/15, 12:13:33 PM Eastern Standard Time
-2015-11-05 12:13:34.224 LongRunningTaskLocationExample[1788:397433] <+42.34136236,-71.36114616> +/- 30.00m (speed 0.00 mps / course -1.00) @ 11/5/15, 12:13:34 PM Eastern Standard Time
+...
 2015-11-05 12:13:34.748 LongRunningTaskLocationExample[1788:397433] -[AppDelegate applicationWillResignActive:]
 2015-11-05 12:13:35.214 LongRunningTaskLocationExample[1788:397433] <+42.34136236,-71.36114616> +/- 30.00m (speed 0.00 mps / course -1.00) @ 11/5/15, 12:13:35 PM Eastern Standard Time
 2015-11-05 12:13:35.216 LongRunningTaskLocationExample[1788:397433] State: Inactive, BackgroundTimeRemaining: Infinite
