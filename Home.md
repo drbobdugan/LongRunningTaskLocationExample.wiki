@@ -1,4 +1,4 @@
-## LongRunningTaskLoExactionample
+## LongRunningTaskLocationExactionample
 
 A minimized project that demonstrates how create a long running iOS background task using location.
 
