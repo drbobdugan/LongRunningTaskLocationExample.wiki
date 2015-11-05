@@ -1,6 +1,8 @@
 ## LongRunningTaskLocationExactionample
 
-A minimized project that demonstrates how create a long running iOS background task using location.
+A minimized project that demonstrates how create a long running iOS background task using CLLocationManager.  One "gotcha" if you want to copy this code to your own project is to make sure:
+- you check `Capabilities -> Background Modes -> Location Updates`
+- you add the following entry to Info.plist: key: `NSLocationAlwaysUsageDescription` type: `String` value: a string like `You need to accept this if you want the application to work with location services.`
 
 The project can be run from xcode (lots of good debugging feedback) or standalone. After downloading, building, and running the project you will see a simple UI:
 
